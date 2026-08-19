@@ -21,7 +21,7 @@ export default function Header({ theme, onToggleTheme }) {
 
         <nav className="header-nav" aria-label="Primary navigation">
           <a
-            href="https://github.com"
+            href="https://github.com/P-SaiPraneeth/Pixelzip"
             className="nav-link"
             target="_blank"
             rel="noopener noreferrer"
